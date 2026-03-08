@@ -1,0 +1,43 @@
+Лабораторна робота №4 — Звіт (Варіант 9)
+Вхідний файл: variant09.csv
+
+== ДО очищення ==
+Рядків: 50
+Повних дублікатів: 3
+Дублікатів за ключем ['delivery_id']: 4
+Пропуски по колонках:
+             missing  missing_%
+courier            4        8.0
+time_min           3        6.0
+delivery_id        0        0.0
+city               0        0.0
+distance_km        0        0.0
+
+== Налаштування очищення ==
+Числові колонки: ['time_min', 'distance_km']
+Категоріальні колонки: ['city', 'courier']
+Пропуски: courier -> 'Unknown', time_min -> медіана
+Outlier column: time_min
+Outlier method: iqr
+Outlier action: drop
+
+== ПІСЛЯ очищення ==
+Рядків після видалення дублікатів: 46
+Рядків після видалення аномалій: 44
+Повних дублікатів: 0
+Дублікатів за ключем ['delivery_id']: 0
+Аномалій у 'time_min' (виявлено): 2
+Outlier bounds (IQR): 10.0000 .. 48.0000
+Пропуски по колонках:
+                     missing  missing_%
+delivery_id                0        0.0
+city                       0        0.0
+time_min                   0        0.0
+distance_km                0        0.0
+courier                    0        0.0
+is_outlier_time_min        0        0.0
+
+Файли результатів:
+- clean_variant09.csv
+- outliers_variant09.csv
+- report_variant09.txt

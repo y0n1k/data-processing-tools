@@ -1,0 +1,3 @@
+delivery_id,city,time_min,distance_km,courier,is_outlier_time_min
+5039,Dnipro,300.0,25.0,Andrii,1
+5040,Kharkiv,2.0,1.2,Oksana,1

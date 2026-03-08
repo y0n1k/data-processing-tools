@@ -1,0 +1,20 @@
+student_id,subject_id,score,subject_name,credits
+1002,201,58,Mathematics,5
+1004,201,43,Mathematics,5
+1007,202,54,Physics,4
+1008,202,39,Physics,4
+1010,202,47,Physics,4
+1013,203,56,Programming,6
+1014,203,49,Programming,6
+1017,204,59,Databases,5
+1018,204,34,Databases,5
+1020,204,52,Databases,5
+1023,205,57,Statistics,4
+1024,205,41,Statistics,4
+1028,206,55,Computer Networks,5
+1029,206,48,Computer Networks,5
+1032,207,53,English,3
+1033,207,46,English,3
+1035,207,58,English,3
+1038,208,51,History,3
+1039,208,44,History,3

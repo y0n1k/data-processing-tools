@@ -1,0 +1,65 @@
+Лабораторна робота №3 — Звіт (Варіант 9)
+
+== Таблиця A ==
+shape: (40, 3)
+columns: ['student_id', 'subject_id', 'score']
+dtypes:
+student_id    int64
+subject_id    int64
+score         int64
+dtype: object
+head(5):
+ student_id  subject_id  score
+       1001         201     95
+       1002         201     58
+       1003         201     72
+       1004         201     43
+       1005         201     67
+
+== Таблиця B ==
+shape: (8, 3)
+columns: ['subject_id', 'subject_name', 'credits']
+dtypes:
+subject_id      int64
+subject_name      str
+credits         int64
+dtype: object
+head(5):
+ subject_id subject_name  credits
+        201  Mathematics        5
+        202      Physics        4
+        203  Programming        6
+        204    Databases        5
+        205   Statistics        4
+
+== Після фільтрації A ==
+shape: (19, 3)
+head(5):
+ student_id  subject_id  score
+       1002         201     58
+       1004         201     43
+       1007         202     54
+       1008         202     39
+       1010         202     47
+
+== GroupBy report (перші 10 рядків) ==
+ subject_id  count      mean  min
+        203      2 52.500000   49
+        207      3 52.333333   46
+        206      2 51.500000   48
+        201      2 50.500000   43
+        205      2 49.000000   41
+        204      3 48.333333   34
+        208      2 47.500000   44
+        202      3 46.666667   39
+
+== Merge result ==
+merge key: subject_id, how: left
+shape: (19, 5)
+head(5):
+ student_id  subject_id  score subject_name  credits
+       1002         201     58  Mathematics        5
+       1004         201     43  Mathematics        5
+       1007         202     54      Physics        4
+       1008         202     39      Physics        4
+       1010         202     47      Physics        4

@@ -1,0 +1,8 @@
+2026-04-13 19:01:04,708 | INFO | Run ID: 20260413_190104
+2026-04-13 19:01:04,738 | INFO | Python: 3.12.6 | Platform: Windows-11-10.0.26200-SP0
+2026-04-13 19:01:04,738 | INFO | Config: configs/config.yaml | Log: logs\run_20260413_190104.log
+2026-04-13 19:01:04,740 | INFO | Loaded data: (55, 5) from data/raw/variant09.csv
+2026-04-13 19:01:04,775 | INFO | Model trained.
+2026-04-13 19:01:04,788 | INFO | Metrics: {'accuracy': 1.0, 'precision': 1.0, 'recall': 1.0, 'f1': 1.0, 'roc_auc': 1.0}
+2026-04-13 19:01:04,796 | INFO | Variant 9 Check: ROC-AUC is available (1.0000)
+2026-04-13 19:01:04,797 | INFO | Artifacts saved to: artifacts\run_20260413_190104

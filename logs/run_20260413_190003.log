@@ -1,0 +1,4 @@
+2026-04-13 19:00:03,244 | INFO | Run ID: 20260413_190003
+2026-04-13 19:00:03,273 | INFO | Python: 3.12.6 | Platform: Windows-11-10.0.26200-SP0
+2026-04-13 19:00:03,273 | INFO | Config: configs/config.yaml | Log: logs\run_20260413_190003.log
+2026-04-13 19:00:03,276 | INFO | Loaded data: (55, 5) from data/raw/variant09.csv

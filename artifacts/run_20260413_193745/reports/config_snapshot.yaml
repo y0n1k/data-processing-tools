@@ -1,0 +1,30 @@
+project:
+  name: "data_project"
+  seed: 42
+  run_id_mode: "timestamp"   # timestamp | fixed
+  run_id: "run_local"
+
+data:
+  input_csv: "data/raw/variant09.csv"
+  target: "passed_exam"
+  num_cols:
+    - "hours_studied"
+    - "attendance_rate"
+  cat_cols:
+    - "faculty"
+  test_size: 0.2
+
+model:
+  task: "classification"     # classification | regression
+  name: "logreg"             # logreg | rf | linreg
+  params:
+    max_iter: 200
+    n_estimators: 200
+    max_depth: null
+
+output:
+  artifacts_dir: "artifacts"
+  logs_dir: "logs"
+  save_predictions: true
+  save_model: true
+  save_report: true

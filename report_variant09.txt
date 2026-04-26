@@ -1,0 +1,13 @@
+Лабораторна робота №5 — Звіт (Варіант 9)
+Вхідний файл: variant09.csv
+TARGET: late
+NUM_COLS: ['distance', 'time_min', 'weight']
+CAT_COLS: ['city', 'courier']
+Scaler: minmax
+
+Train size: 8 | Test size: 2
+X_train transformed shape: (8, 10)
+X_test transformed shape: (2, 10)
+
+Назви ознак після One-Hot Encoding:
+distance, time_min, weight, city_Kyiv, city_Lviv, city_Odessa, courier_Ivan, courier_Maria, courier_Petro, courier_Svitlana

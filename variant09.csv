@@ -1,0 +1,11 @@
+distance,time_min,weight,city,courier,late
+12.5,45,2.1,Lviv,Ivan,0
+5.2,20,0.5,Kyiv,Petro,0
+25.0,90,15.0,Odessa,Svitlana,1
+10.8,55,5.0,Lviv,Ivan,1
+2.1,15,0.8,Kyiv,Maria,0
+30.5,,12.0,Odessa,Svitlana,1
+15.0,60,,Lviv,Petro,0
+8.4,35,1.2,Kyiv,Maria,0
+18.2,80,4.5,Odessa,Ivan,1
+11.0,40,3.0,,Petro,0
